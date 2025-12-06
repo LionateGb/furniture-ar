@@ -1,2 +1,2 @@
 # furniture-ar
-ar frniture profuct
+ar frniture product
